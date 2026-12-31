@@ -1,0 +1,1 @@
+export default {testDir:'tests',use:{baseURL:'http://localhost:4173',launchOptions:{executablePath:process.env.CHROME_PATH,args:['--use-gl=swiftshader','--enable-unsafe-swiftshader']}},webServer:{command:'npx vite preview --port 4173',port:4173}};
